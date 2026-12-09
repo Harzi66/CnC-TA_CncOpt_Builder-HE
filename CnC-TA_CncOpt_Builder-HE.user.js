@@ -4,7 +4,7 @@
 // @version      0.3.17
 // @description  Vergleicht eine Basis mit einem CnCTAOpt-Link, verschiebt vorhandene Gebäude und prüft anschließend die tatsächliche Aufstellung.
 // @author       Harzi
-// @license       Harzi Harzi Free Use License
+// @license       Harzi Free Use License
 // @match        https://*.alliances.commandandconquer.com/*/index.aspx*
 // @downloadURL  https://raw.githubusercontent.com/Harzi66/CnC-TA_CncOpt_Builder-HE/main/CnC-TA_CncOpt_Builder-HE.user.js
 // @updateURL    https://raw.githubusercontent.com/Harzi66/CnC-TA_CncOpt_Builder-HE/main/CnC-TA_CncOpt_Builder-HE.user.js
