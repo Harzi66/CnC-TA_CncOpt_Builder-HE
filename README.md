@@ -170,3 +170,10 @@ Der CnC-TA CncOpt Builder - HE ist Teil der **Harzi's C&C TA Script**-Projekte.
 **Von Spielern für Spieler.**
 
 Viel Spaß beim Optimieren eurer Basen! 🚀
+
+
+## Lizenz
+
+Die eigenen, von Harzi / Harzi66 erstellten Bestandteile dieses Projekts unterliegen der [Harzi Free Use License](LICENSE). Private und sonstige nicht-kommerzielle Nutzung ist kostenlos gestattet. Jede kommerzielle Nutzung dieser eigenen Bestandteile bedarf der vorherigen ausdrücklichen schriftlichen Erlaubnis von Harzi / Harzi66.
+
+Eingebundene oder mitgelieferte Scripts, Bibliotheken, Frameworks, Assets und sonstige Fremdkomponenten sind ausdrücklich ausgenommen und behalten ihre jeweiligen Urheberrechts- und Lizenzbedingungen. Die Harzi Free Use License ersetzt oder beschränkt keine Rechte Dritter.
